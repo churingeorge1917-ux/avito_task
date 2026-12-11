@@ -33,9 +33,13 @@
 
 CSV-файлы для теста и обучения модели и файл для выдачи топ-10 каждой выдачи кладем в папку со скриптами.
 Я привожу пример команд для powershell, поэтому без осуждения:
-python features.py
-python train.py --output run
-python pack_submission.py run/submission.csv --candidates test.csv.gz --output run/submission-top10.txt
 
+```
+python features.py
+
+python train.py --output run
+
+python pack_submission.py run/submission.csv --candidates test.csv.gz --output run/submission-top10.txt
+```
 
 
