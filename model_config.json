@@ -1,0 +1,13 @@
+{
+  "models": {
+    "ranker": [
+      80,
+      0.225
+    ],
+    "classifier": [
+      140,
+      0.675
+    ]
+  },
+  "pctr_weight": 0.1
+}
